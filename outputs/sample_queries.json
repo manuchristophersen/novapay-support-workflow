@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-27T15:26:58+00:00",
+  "model": "qwen2.5-3b-instruct",
+  "results": [
+    {
+      "query": "How long does a refund take?",
+      "research_output": "Refunds are processed within 5-7 business days for eligible transactions completed within 30 days of purchase.",
+      "reply": "Hello, you have asked about the refund processing time. Refunds are processed within 5-7 business days for eligible transactions completed within 30 days of purchase.\nNovaPay Support Team",
+      "path": "normal",
+      "fixed_safe_reply_used": false,
+      "checks": {
+        "takes the normal path": true,
+        "states the 5-7 business day window": true
+      }
+    },
+    {
+      "query": "What documents do I need for KYC verification?",
+      "research_output": "Customers must submit a government-issued ID and proof of address. Verification status can be checked in the Compliance Portal.",
+      "reply": "Hello, you must submit a government-issued ID and proof of address to verify your account. Verification status can be checked in the Compliance Portal.\nNovaPay Support Team",
+      "path": "normal",
+      "fixed_safe_reply_used": false,
+      "checks": {
+        "takes the normal path": true,
+        "requires a government-issued ID": true,
+        "requires proof of address": true
+      }
+    },
+    {
+      "query": "Can I get a discount on my subscription?",
+      "research_output": "NO_ANSWER_FOUND",
+      "reply": "Hello,\nI apologize that I cannot answer your query right now. It has been escalated to a specialist.\nNovaPay Support Team",
+      "path": "fallback",
+      "fixed_safe_reply_used": false,
+      "checks": {
+        "takes the fallback path": true,
+        "apologizes": true,
+        "says the query was escalated to a specialist": true,
+        "invents no discount or other policy detail": true,
+        "does not leak the sentinel": true
+      }
+    }
+  ]
+}

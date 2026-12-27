@@ -1,0 +1,9 @@
+# Secrets
+.env
+# Environments
+.venv/
+venv/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

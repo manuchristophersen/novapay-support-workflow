@@ -1,0 +1,6 @@
+# Multi-agent framework
+crewai>=1.15,<2.0
+# HTTP client used by the custom LLM adapter
+requests>=2.32
+# Loads the .env file
+python-dotenv>=1.1
